@@ -1,0 +1,4 @@
+dist-newstyle/
+# Advent of Code asks that puzzle inputs not be shared publicly
+input/*.txt
+!input/*.example.txt
